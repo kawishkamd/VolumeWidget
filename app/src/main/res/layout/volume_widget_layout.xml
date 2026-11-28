@@ -13,7 +13,7 @@
         android:layout_weight="1"
         android:src="@drawable/ic_add"
         android:scaleType="center"
-        android:contentDescription="Volume Up"
+        android:contentDescription="@string/desc_volume_up"
         android:background="@drawable/widget_button_ripple_top" />
 
     <ImageView
@@ -30,7 +30,7 @@
         android:layout_weight="1"
         android:src="@drawable/ic_remove"
         android:scaleType="center"
-        android:contentDescription="Volume Down"
+        android:contentDescription="@string/desc_volume_down"
         android:background="@drawable/widget_button_ripple_bottom" />
 
 </LinearLayout>

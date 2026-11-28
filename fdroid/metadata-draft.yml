@@ -1,0 +1,28 @@
+# Draft F-Droid metadata for the fdroiddata merge request.
+# This file is NOT used by this repo's build — it is a staging copy to paste into
+# fdroiddata as metadata/io.github.kawishkamd.volumewidget.yml
+# Validate with:  fdroid lint io.github.kawishkamd.volumewidget
+#                 fdroid build io.github.kawishkamd.volumewidget
+Categories:
+  - System
+License: GPL-3.0-or-later
+AuthorName: kawishkamd
+SourceCode: https://github.com/kawishkamd/VolumeWidget
+IssueTracker: https://github.com/kawishkamd/VolumeWidget/issues
+Changelog: https://github.com/kawishkamd/VolumeWidget/releases
+
+RepoType: git
+Repo: https://github.com/kawishkamd/VolumeWidget.git
+
+Builds:
+  - versionName: '2.2'
+    versionCode: 4
+    commit: v2.2
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: Tags
+CurrentVersion: '2.2'
+CurrentVersionCode: 4

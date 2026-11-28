@@ -23,7 +23,9 @@ VolumeWidget requests exactly one permission:
 No internet access, no storage access, no analytics, no background services. The tap handler can't be triggered by other apps.
 
 ## Installation
-You can download the latest APK directly from the [Releases](https://github.com/kawishkamd/volumewidget/releases) page. 
+
+- **[Obtainium](https://github.com/ImranR98/Obtainium)** (recommended — automatic updates): add the repo URL `https://github.com/kawishkamd/VolumeWidget` in Obtainium to install and auto-update straight from GitHub Releases.
+- **Manual:** download the latest APK directly from the [Releases](https://github.com/kawishkamd/volumewidget/releases) page.
 
 ## Upgrading to v2.2 (new signing key)
 v2.2 is signed with a new release key. Android **won't** update a v2.1-or-earlier install in place — you'll see a signature-mismatch error ("App not installed"). To move to v2.2:

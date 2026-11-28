@@ -1,0 +1,4 @@
+v2.2
+
+* Rotated to a new app signing key. Updating from v2.1 or earlier needs a one-time uninstall and reinstall, because Android blocks in-place updates across a signing-key change.
+* The project is now licensed under GPL-3.0-or-later.

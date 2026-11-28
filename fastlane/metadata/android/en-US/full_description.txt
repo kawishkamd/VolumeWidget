@@ -1,0 +1,15 @@
+Volume Widget is a clean, open-source home-screen widget for controlling your device volume — a trustworthy replacement when your phone's physical volume buttons are broken or unreliable.
+
+Add the widget to your home screen and adjust the volume with a single tap, right where you need it.
+
+Features:
+
+* Simple, clean interface with dark mode support
+* Custom ripple animations and haptic feedback on each tap
+* No internet access, no storage access, no analytics, no background services
+
+Permissions:
+
+Volume Widget requests exactly one permission — VIBRATE — for the haptic click when you tap + or −. The tap handler cannot be triggered by other apps.
+
+Fully open source and licensed under the GNU General Public License v3.0 or later.

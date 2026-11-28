@@ -4,6 +4,8 @@ A clean, open-source Android Volume Widget.
 
 The perfect trustworthy replacement if your phone's physical volume buttons are broken or unreliable. VolumeWidget provides quick access to your volume controls directly from your home screen.
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
 ![Volume Widget Preview](widget.jpg)
 
 ## Features
@@ -41,3 +43,6 @@ Starting with v2.1, the app ID changed from `com.example.volumewidget` to `io.gi
 
 ## Requirements
 - Android 7.0 (API 24) or higher.
+
+## License
+VolumeWidget is free software licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`) — see [LICENSE](LICENSE) for the full text. You're free to use, study, share, and modify it; derivative works must stay under the same license.

@@ -23,6 +23,15 @@ No internet access, no storage access, no analytics, no background services. The
 ## Installation
 You can download the latest APK directly from the [Releases](https://github.com/kawishkamd/volumewidget/releases) page. 
 
+## Upgrading to v2.2 (new signing key)
+v2.2 is signed with a new release key. Android **won't** update a v2.1-or-earlier install in place — you'll see a signature-mismatch error ("App not installed"). To move to v2.2:
+
+1. Install the v2.2 APK.
+2. Remove the old widget from your home screen and add the new one.
+3. Uninstall the previous "Volume Widget".
+
+This is a one-time step. Updates from v2.2 onward install normally.
+
 ## Upgrading from v2.0 or earlier
 Starting with v2.1, the app ID changed from `com.example.volumewidget` to `io.github.kawishkamd.volumewidget`. Android treats this as a new app, so it **won't** update the old one in place:
 
